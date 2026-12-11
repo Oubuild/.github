@@ -399,6 +399,25 @@ projects:
     featured: false
     hidden: false
 
+  - id: navs
+    name:
+      zh: RYANUO 导航
+      en: RYANUO Navs
+    repo: oubuild/navs
+    type: self
+    status: active
+    demo: https://navs.ryanuo.cc/
+    description:
+      zh: 个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。
+      en: A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates.
+    tags:
+      - Vue
+      - Vite
+      - Navigation
+    year: 2026
+    featured: false
+    hidden: false
+
   - id: draw
     name:
       zh: 在线绘图工具
