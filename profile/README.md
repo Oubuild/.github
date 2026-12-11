@@ -38,6 +38,7 @@
 | C++ AI 面试题 | [Demo](https://cpp.ryanuo.cc/cppinterview) | [Source](https://github.com/oubuild/cpp-quiz) | 🟡 |
 | Markdown 在线编辑器 | [Demo](https://md.ryanuo.cc/) | [Source](https://github.com/oubuild/md) | 🟡 |
 | tools | [Demo](https://tools.ryanuo.cc/) | [Source](https://github.com/oubuild/html-tools) | 🟡 |
+| RYANUO 导航 | [Demo](https://navs.ryanuo.cc/) | [Source](https://github.com/oubuild/navs) | 🟢 |
 | 在线绘图工具 | [Demo](https://draw.ryanuo.cc/) | [Source](https://github.com/DayuanJiang/next-ai-draw-io) | 🔵 |
 <!-- PROJECTS:END -->
 
