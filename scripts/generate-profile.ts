@@ -37,6 +37,7 @@ interface ProjectInput {
   description: LocalizedText
   tags?: string[]
   year: number
+  updated?: string
   image?: string | null
   featured?: boolean
   hidden?: boolean
@@ -150,6 +151,8 @@ function validate(data: ProfileData) {
       fail(`${where}.description.zh and description.en are required`)
     if (!Number.isInteger(project.year) || project.year < 2000)
       fail(`${where}.year must be a valid year`)
+    if (project.updated && !/^\d{4}-\d{2}$/.test(project.updated))
+      fail(`${where}.updated must be YYYY-MM`)
     if (project.demo && !isHttpUrl(project.demo))
       fail(`${where}.demo is not a valid URL: ${project.demo}`)
     if (project.source && !isHttpUrl(project.source))
@@ -168,12 +171,13 @@ function renderProjectsTable(projects: Project[]) {
   const rows = visible.map((project) => {
     const demo = markdownLink('Demo', project.demo)
     const source = markdownLink('Source', project.source)
-    return `| ${project.name.zh} | ${demo} | ${source} | ${TYPE_EMOJI[project.type]} |`
+    const updated = project.updated ?? '-'
+    return `| ${project.name.zh} | ${demo} | ${source} | ${updated} | ${TYPE_EMOJI[project.type]} |`
   })
 
   return [
-    '| Project | Demo | Source | Type |',
-    '| --- | --- | --- | --- |',
+    '| Project | Demo | Source | 修改时间 | Type |',
+    '| --- | --- | --- | --- | --- |',
     ...rows,
   ].join('\n')
 }

@@ -7,6 +7,26 @@ profile:
     en: Open Source Projects & Labs
 
 projects:
+  - id: navs
+    name:
+      zh: RYANUO 导航
+      en: RYANUO Navs
+    repo: oubuild/navs
+    type: self
+    status: active
+    demo: https://navs.ryanuo.cc/
+    description:
+      zh: 个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。
+      en: A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates.
+    tags:
+      - Vue
+      - Vite
+      - Navigation
+    year: 2026
+    updated: 2026-12
+    featured: false
+    hidden: false
+
   - id: shutter
     name:
       zh: Shutter 截图
@@ -23,6 +43,7 @@ projects:
       - Rust
       - Screenshot
     year: 2026
+    updated: 2026-11
     featured: true
     hidden: false
 
@@ -42,6 +63,7 @@ projects:
       - Embedded
       - Vue
     year: 2026
+    updated: 2026-10
     featured: true
     hidden: false
 
@@ -61,6 +83,7 @@ projects:
       - React
       - Embedded
     year: 2026
+    updated: 2026-10
     featured: true
     hidden: false
 
@@ -80,13 +103,14 @@ projects:
       - FreeRTOS
       - LVGL
     year: 2026
+    updated: 2026-10
     featured: true
     hidden: false
 
   - id: iotsystem
     name:
-      zh: E2 IoT 设备管理平台
-      en: E2 IoT Platform
+      zh: IoT 设备管理平台
+      en: IoT Platform
     repo: Lab0x-Embedded/iotsystem
     type: self
     status: active
@@ -99,6 +123,7 @@ projects:
       - Qt6
       - MQTT
     year: 2026
+    updated: 2026-10
     featured: true
     hidden: false
 
@@ -118,6 +143,7 @@ projects:
       - uTools
       - TypeScript
     year: 2026
+    updated: 2026-09
     featured: false
     hidden: false
 
@@ -137,6 +163,7 @@ projects:
       - AI
       - CLI
     year: 2026
+    updated: 2026-08
     featured: true
     hidden: false
 
@@ -156,6 +183,7 @@ projects:
       - C++
       - UI
     year: 2026
+    updated: 2026-11
     featured: true
     hidden: false
 
@@ -174,6 +202,7 @@ projects:
       - VitePress
       - C++
     year: 2023
+    updated: 2026-08
     featured: false
     hidden: false
 
@@ -193,6 +222,7 @@ projects:
       - Markdown
       - Resume
     year: 2025
+    updated: 2026-11
     featured: true
     hidden: false
 
@@ -212,6 +242,7 @@ projects:
       - Cloudflare
       - B2
     year: 2025
+    updated: 2026-12
     featured: false
     hidden: false
 
@@ -230,6 +261,7 @@ projects:
       - Nuxt
       - Vue
     year: 2024
+    updated: 2026-09
     featured: false
     hidden: false
 
@@ -249,6 +281,7 @@ projects:
       - Vue3
       - UnoCSS
     year: 2025
+    updated: 2026-11
     featured: false
     hidden: false
 
@@ -268,6 +301,7 @@ projects:
       - Vue3
       - UnoCSS
     year: 2025
+    updated: 2025-09
     featured: false
     hidden: false
 
@@ -285,6 +319,7 @@ projects:
     tags:
       - Nuxt
     year: 2025
+    updated: 2026-12
     featured: false
     hidden: false
 
@@ -304,6 +339,7 @@ projects:
       - Extension
       - Vue3
     year: 2025
+    updated: 2026-11
     featured: false
     hidden: false
 
@@ -323,6 +359,7 @@ projects:
       - Markdown
       - UnoCSS
     year: 2024
+    updated: 2026-12
     featured: false
     hidden: false
 
@@ -342,6 +379,7 @@ projects:
       - Python
       - AI
     year: 2026
+    updated: 2026-12
     featured: false
     hidden: false
 
@@ -360,6 +398,7 @@ projects:
       - C++
       - AI
     year: 2026
+    updated: 2026-08
     featured: false
     hidden: false
 
@@ -378,6 +417,7 @@ projects:
       - Markdown
       - Vue
     year: 2025
+    updated: 2026-09
     featured: false
     hidden: false
 
@@ -396,25 +436,7 @@ projects:
       - HTML
       - Tools
     year: 2025
-    featured: false
-    hidden: false
-
-  - id: navs
-    name:
-      zh: RYANUO 导航
-      en: RYANUO Navs
-    repo: oubuild/navs
-    type: self
-    status: active
-    demo: https://navs.ryanuo.cc/
-    description:
-      zh: 个人技术导航站，按常用开发网站、工具、框架等分组收录并支持搜索，持续更新中。
-      en: A personal developer navigation site grouping common dev sites, tools, and frameworks, with search and continuous updates.
-    tags:
-      - Vue
-      - Vite
-      - Navigation
-    year: 2026
+    updated: 2026-08
     featured: false
     hidden: false
 
@@ -434,5 +456,6 @@ projects:
       - AI
       - Draw.io
     year: 2025
+    updated: 2026-12
     featured: true
     hidden: false
