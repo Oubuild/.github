@@ -38,6 +38,7 @@ interface ProjectInput {
   tags?: string[]
   year: number
   updated?: string
+  commit?: string
   image?: string | null
   featured?: boolean
   hidden?: boolean
@@ -151,8 +152,10 @@ function validate(data: ProfileData) {
       fail(`${where}.description.zh and description.en are required`)
     if (!Number.isInteger(project.year) || project.year < 2000)
       fail(`${where}.year must be a valid year`)
-    if (project.updated && !/^\d{4}-\d{2}$/.test(project.updated))
-      fail(`${where}.updated must be YYYY-MM`)
+    if (project.updated && !/^\d{4}-\d{2}-\d{2}$/.test(project.updated))
+      fail(`${where}.updated must be YYYY-MM-DD`)
+    if (project.commit && !/^[0-9a-f]{7,40}$/.test(project.commit))
+      fail(`${where}.commit must be a hex commit SHA`)
     if (project.demo && !isHttpUrl(project.demo))
       fail(`${where}.demo is not a valid URL: ${project.demo}`)
     if (project.source && !isHttpUrl(project.source))
@@ -166,12 +169,24 @@ function markdownLink(label: string, href?: string | null) {
   return `[${label}](${href})`
 }
 
+function commitUrl(repo: string, sha: string) {
+  return `https://github.com/${repo}/commit/${sha}`
+}
+
+function formatUpdated(project: Project) {
+  if (!project.updated)
+    return project.commit ? markdownLink(project.commit.slice(0, 7), commitUrl(project.repo, project.commit)) : '-'
+  return project.commit
+    ? markdownLink(project.updated, commitUrl(project.repo, project.commit))
+    : project.updated
+}
+
 function renderProjectsTable(projects: Project[]) {
   const visible = projects.filter(project => !project.hidden)
   const rows = visible.map((project) => {
     const demo = markdownLink('Demo', project.demo)
     const source = markdownLink('Source', project.source)
-    const updated = project.updated ?? '-'
+    const updated = formatUpdated(project)
     return `| ${project.name.zh} | ${demo} | ${source} | ${updated} | ${TYPE_EMOJI[project.type]} |`
   })
 

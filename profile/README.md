@@ -17,29 +17,29 @@
 
 | Project | Demo | Source | 修改时间 | Type |
 | --- | --- | --- | --- | --- |
-| RYANUO 导航 | [Demo](https://navs.ryanuo.cc/) | [Source](https://github.com/oubuild/navs) | 2026-12 | 🟢 |
-| Shutter 截图 | [Demo](https://shutter.ryanuo.cc/) | [Source](https://github.com/oubuild/Shutter) | 2026-11 | 🟢 |
-| 通用芯片引脚查询 | [Demo](https://pinatlas.ryanuo.cc/) | [Source](https://github.com/Lab0x-Embedded/pinatlas) | 2026-10 | 🟢 |
-| 嵌入式工具箱 | [Demo](https://embedkit.ryanuo.cc/) | [Source](https://github.com/Lab0x-Embedded/embedkit) | 2026-10 | 🟢 |
-| 工业边缘网关 | [Demo](https://github.com/Lab0x-Embedded/industrial-edge-gateway) | [Source](https://github.com/Lab0x-Embedded/industrial-edge-gateway) | 2026-10 | 🟢 |
-| IoT 设备管理平台 | [Demo](https://github.com/Lab0x-Embedded/iotsystem) | [Source](https://github.com/Lab0x-Embedded/iotsystem) | 2026-10 | 🟢 |
-| 进制转换工具 | [Demo](https://github.com/Lab0x-Embedded/utools-radix-converter) | [Source](https://github.com/Lab0x-Embedded/utools-radix-converter) | 2026-09 | 🟢 |
-| Skills Manager | [Demo](https://github.com/oubuild/skills-manager) | [Source](https://github.com/oubuild/skills-manager) | 2026-08 | 🟢 |
-| QtShadcn | [Demo](https://qtshadcn.ryanuo.cc/) | [Source](https://github.com/QtShadcn/qtshadcn) | 2026-11 | 🟢 |
-| C++ 文档查看 | [Demo](https://cpp.ryanuo.cc/) | [Source](https://github.com/ryanuo/cpp-docs) | 2026-08 | 🟢 |
-| 简历生成器 | [Demo](https://resume.ryanuo.cc/) | [Source](https://github.com/NxResume/DualMode-ResumeEditor) | 2026-11 | 🟢 |
-| 图床管理器 | [Demo](https://bnd.ryanuo.cc/) | [Source](https://github.com/blazeb2/blazeb2-next) | 2026-12 | 🟢 |
-| 封面生成器 | [Demo](https://cover.ryanuo.cc/) | [Source](https://github.com/ryanuo/own-cover) | 2026-09 | 🟢 |
-| 今天吃什么 | [Demo](https://eat.ryanuo.cc/) | [Source](https://github.com/ryanuo/whatToEat) | 2026-11 | 🟢 |
-| 网站截图 Web | [Demo](https://mts.ryanuo.cc/) | [Source](https://github.com/ryanuo/mts) | 2025-09 | 🟢 |
-| 网站监控 STATUS | [Demo](https://status.ryanuo.cc/) | [Source](https://github.com/ryanuo/status) | 2026-12 | 🟢 |
-| TAB 标签插件 | [Demo](https://tab.ryanuo.cc/) | [Source](https://github.com/ryanuo/n-tab) | 2026-11 | 🟢 |
-| 我的主页 | [Demo](https://ryanuo.cc/) | [Source](https://github.com/ryanuo/ryanuo.cc) | 2026-12 | 🟢 |
-| 个人 SKILLS | [Demo](https://github.com/ryanuo/skills) | [Source](https://github.com/ryanuo/skills) | 2026-12 | 🟢 |
-| C++ AI 面试题 | [Demo](https://cpp.ryanuo.cc/cppinterview) | [Source](https://github.com/oubuild/cpp-quiz) | 2026-08 | 🟡 |
-| Markdown 在线编辑器 | [Demo](https://md.ryanuo.cc/) | [Source](https://github.com/oubuild/md) | 2026-09 | 🟡 |
-| tools | [Demo](https://tools.ryanuo.cc/) | [Source](https://github.com/oubuild/html-tools) | 2026-08 | 🟡 |
-| 在线绘图工具 | [Demo](https://draw.ryanuo.cc/) | [Source](https://github.com/DayuanJiang/next-ai-draw-io) | 2026-12 | 🔵 |
+| RYANUO 导航 | [Demo](https://navs.ryanuo.cc/) | [Source](https://github.com/oubuild/navs) | [2026-12-11](https://github.com/oubuild/navs/commit/69927d1cd230eaa53bd43ecd80f6656f2d9986dd) | 🟢 |
+| Shutter 截图 | [Demo](https://shutter.ryanuo.cc/) | [Source](https://github.com/oubuild/Shutter) | [2026-11-19](https://github.com/oubuild/Shutter/commit/a8f5068fe46b80d59394cf86481e11375e089283) | 🟢 |
+| 通用芯片引脚查询 | [Demo](https://pinatlas.ryanuo.cc/) | [Source](https://github.com/Lab0x-Embedded/pinatlas) | [2026-10-24](https://github.com/Lab0x-Embedded/pinatlas/commit/81368e24e3016430464e216c915d73cf91147b5a) | 🟢 |
+| 嵌入式工具箱 | [Demo](https://embedkit.ryanuo.cc/) | [Source](https://github.com/Lab0x-Embedded/embedkit) | [2026-10-17](https://github.com/Lab0x-Embedded/embedkit/commit/3852fcee369fa85485fcc248d3b7e5a9dfb935a0) | 🟢 |
+| 工业边缘网关 | [Demo](https://github.com/Lab0x-Embedded/industrial-edge-gateway) | [Source](https://github.com/Lab0x-Embedded/industrial-edge-gateway) | [2026-10-29](https://github.com/Lab0x-Embedded/industrial-edge-gateway/commit/7200b7a3142a236e26dfae54b569fd38be25f535) | 🟢 |
+| IoT 设备管理平台 | [Demo](https://github.com/Lab0x-Embedded/iotsystem) | [Source](https://github.com/Lab0x-Embedded/iotsystem) | [2026-10-06](https://github.com/Lab0x-Embedded/iotsystem/commit/d93d995fca4e8c859ae1c4dbc39a9d71cb1f4a16) | 🟢 |
+| 进制转换工具 | [Demo](https://github.com/Lab0x-Embedded/utools-radix-converter) | [Source](https://github.com/Lab0x-Embedded/utools-radix-converter) | [2026-09-15](https://github.com/Lab0x-Embedded/utools-radix-converter/commit/fab7515a09263fb821f204eb214d53a38d342328) | 🟢 |
+| Skills Manager | [Demo](https://github.com/oubuild/skills-manager) | [Source](https://github.com/oubuild/skills-manager) | [2026-08-27](https://github.com/oubuild/skills-manager/commit/c499cca0403d4c76747c9d40b3df49d2a6650837) | 🟢 |
+| QtShadcn | [Demo](https://qtshadcn.ryanuo.cc/) | [Source](https://github.com/QtShadcn/qtshadcn) | [2026-11-20](https://github.com/QtShadcn/qtshadcn/commit/b99bf2f36223538d4a820d35d8ca90a68300b181) | 🟢 |
+| C++ 文档查看 | [Demo](https://cpp.ryanuo.cc/) | [Source](https://github.com/ryanuo/cpp-docs) | [2026-08-24](https://github.com/ryanuo/cpp-docs/commit/5de8e77827115058b82a23eb045fa86ed7fc1bea) | 🟢 |
+| 简历生成器 | [Demo](https://resume.ryanuo.cc/) | [Source](https://github.com/NxResume/DualMode-ResumeEditor) | [2026-11-02](https://github.com/NxResume/DualMode-ResumeEditor/commit/37f6835b05c8c01276dfd23e337af40b0fab7270) | 🟢 |
+| 图床管理器 | [Demo](https://bnd.ryanuo.cc/) | [Source](https://github.com/blazeb2/blazeb2-next) | [2026-12-06](https://github.com/blazeb2/blazeb2-next/commit/9be83a83f3285f3154b65ecbcc53455b862ca730) | 🟢 |
+| 封面生成器 | [Demo](https://cover.ryanuo.cc/) | [Source](https://github.com/ryanuo/own-cover) | [2026-09-01](https://github.com/ryanuo/own-cover/commit/229811dc2c57eb31e85e008e8152e7127b2ba9da) | 🟢 |
+| 今天吃什么 | [Demo](https://eat.ryanuo.cc/) | [Source](https://github.com/ryanuo/whatToEat) | [2026-11-23](https://github.com/ryanuo/whatToEat/commit/9242b17ea222d2e4924f4abc9b41fbad84ec20de) | 🟢 |
+| 网站截图 Web | [Demo](https://mts.ryanuo.cc/) | [Source](https://github.com/ryanuo/mts) | [2025-09-01](https://github.com/ryanuo/mts/commit/04c418c9845230a71cba98a7d3075722defc5e4b) | 🟢 |
+| 网站监控 STATUS | [Demo](https://status.ryanuo.cc/) | [Source](https://github.com/ryanuo/status) | [2026-12-11](https://github.com/ryanuo/status/commit/5bc3d64957b331b6f203cd4f4332809a726f7915) | 🟢 |
+| TAB 标签插件 | [Demo](https://tab.ryanuo.cc/) | [Source](https://github.com/ryanuo/n-tab) | [2026-11-17](https://github.com/ryanuo/n-tab/commit/2128449bf699e0bc4309682b87515be4c4e14441) | 🟢 |
+| 我的主页 | [Demo](https://ryanuo.cc/) | [Source](https://github.com/ryanuo/ryanuo.cc) | [2026-12-13](https://github.com/ryanuo/ryanuo.cc/commit/fce9059905e59cda5865157dcc3d890b5cbc8002) | 🟢 |
+| 个人 SKILLS | [Demo](https://github.com/ryanuo/skills) | [Source](https://github.com/ryanuo/skills) | [2026-12-11](https://github.com/ryanuo/skills/commit/0672045f551cae13b4cdd675c0054318e0a2c34a) | 🟢 |
+| C++ AI 面试题 | [Demo](https://cpp.ryanuo.cc/cppinterview) | [Source](https://github.com/oubuild/cpp-quiz) | [2026-12-13](https://github.com/oubuild/cpp-quiz/commit/04be1ca01d1677a32b2ad2837a72ac83eb1078a1) | 🟡 |
+| Markdown 在线编辑器 | [Demo](https://md.ryanuo.cc/) | [Source](https://github.com/oubuild/md) | [2026-09-26](https://github.com/oubuild/md/commit/9f1220ff8921c9322cd3ff7b731f00149fde3602) | 🟡 |
+| tools | [Demo](https://tools.ryanuo.cc/) | [Source](https://github.com/oubuild/html-tools) | [2026-08-12](https://github.com/oubuild/html-tools/commit/23969439d315d64b569aa8d3d669ed49e3e50152) | 🟡 |
+| 在线绘图工具 | [Demo](https://draw.ryanuo.cc/) | [Source](https://github.com/DayuanJiang/next-ai-draw-io) | [2026-12-11](https://github.com/DayuanJiang/next-ai-draw-io/commit/de622acf32337e7310ad6c5503300d78efd125f1) | 🔵 |
 <!-- PROJECTS:END -->
 
 ## 🧪 About
